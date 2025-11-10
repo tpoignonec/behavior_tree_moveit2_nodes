@@ -44,7 +44,7 @@ class PlanToPose : public StatefulActionNode {
     }
     plan_thread_->join();
     if (planSuccess_) {
-      setOutput("trajectory", finalPlan_.trajectory_);
+      setOutput("trajectory", finalPlan_.trajectory);
       return NodeStatus::SUCCESS;
     } else {
       return NodeStatus::FAILURE;
