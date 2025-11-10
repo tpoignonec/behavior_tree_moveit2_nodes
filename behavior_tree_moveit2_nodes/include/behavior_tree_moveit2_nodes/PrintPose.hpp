@@ -1,3 +1,5 @@
+#pragma once
+
 #include "behaviortree_cpp/action_node.h"
 #include "geometry_msgs/msg/pose_stamped.hpp"
 namespace bt_moveit2_nodes {

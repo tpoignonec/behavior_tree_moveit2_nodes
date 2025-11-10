@@ -1,3 +1,5 @@
+#pragma once
+
 #include "behavior_tree_moveit2_nodes/ExecutePlan.hpp"
 #include "behavior_tree_moveit2_nodes/MoveToPose.hpp"
 #include "behavior_tree_moveit2_nodes/PlanToPose.hpp"

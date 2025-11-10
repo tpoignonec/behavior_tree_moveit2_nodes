@@ -1,3 +1,5 @@
+#pragma once
+
 #include <moveit/move_group_interface/move_group_interface.h>
 
 #include <geometry_msgs/msg/pose_stamped.hpp>
