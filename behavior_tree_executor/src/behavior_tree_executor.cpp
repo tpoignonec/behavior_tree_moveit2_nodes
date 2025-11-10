@@ -52,7 +52,8 @@ void BehaviorTreeExecutor::init() {
   main_tree_ = std::make_shared<BT::Tree>(factory_->createTree("main"));
 
   // Groot 2
-  groot_logger_ = std::make_shared<BT::Groot2Publisher>(*main_tree_);
+  uint16_t groot2_port = 5555;  // TODO(anyone): make this a parameter
+  groot_logger_ = std::make_shared<BT::Groot2Publisher>(*main_tree_, groot2_port);
 
   // Lightweight serialization
   // file_logger_ = std::make_shared<BT::FileLogger2>(*main_tree_,
